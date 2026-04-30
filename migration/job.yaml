@@ -1,0 +1,28 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: db-migrate-v1
+spec:
+  ttlSecondsAfterFinished: 120
+  template:
+    spec:
+      containers:
+        - name: migrate
+          image: busybox
+          command:
+            - sh
+            - -c
+            - |
+              echo "=============================="
+              echo " Database Migration v1.0.0"
+              echo "=============================="
+              echo ""
+              echo "Running: CREATE TABLE users ("
+              echo "  id       SERIAL PRIMARY KEY,"
+              echo "  name     VARCHAR(255),"
+              echo "  email    VARCHAR(255)"
+              echo ");"
+              echo ""
+              echo "[OK] Table 'users' created successfully."
+              echo "[OK] Migration complete. No breaking changes."
+      restartPolicy: Never

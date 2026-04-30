@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: nginx-content
+data:
+  index.html: |
+    <!DOCTYPE html>
+    <html>
+      <head><title>Demo App</title></head>
+      <body style="font-family: sans-serif; text-align: center; padding: 4rem; background: #f0fdf4;">
+        <h1 style="color: #16a34a;">&#10003; Version 1.0 &mdash; All Systems Operational</h1>
+        <p style="color: #555;">Deployed via Octopus Deploy</p>
+      </body>
+    </html>
