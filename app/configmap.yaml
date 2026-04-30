@@ -6,9 +6,14 @@ data:
   index.html: |
     <!DOCTYPE html>
     <html>
-      <head><title>Demo App</title></head>
-      <body style="font-family: sans-serif; text-align: center; padding: 4rem; background: #f0fdf4;">
-        <h1 style="color: #16a34a;">&#10003; Version 1.0 &mdash; All Systems Operational</h1>
-        <p style="color: #555;">Deployed via Octopus Deploy</p>
+      <head><title>500 - Internal Server Error</title></head>
+      <body style="font-family: monospace; padding: 2rem; background: #1a1a1a; color: #ff4444;">
+        <h2>500 &mdash; Internal Server Error</h2>
+        <p style="color: #ffffff;">TypeError: Cannot read properties of undefined (reading 'name')</p>
+        <p style="color: #888;">&nbsp;&nbsp;&nbsp;&nbsp;at UserController.getDashboard (/app/routes/users.js:38:14)</p>
+        <p style="color: #888;">&nbsp;&nbsp;&nbsp;&nbsp;at Layer.handle [as handle_request] (/app/node_modules/express/lib/router/layer.js:95:5)</p>
+        <p style="color: #888;">&nbsp;&nbsp;&nbsp;&nbsp;at next (/app/node_modules/express/lib/router/route.js:144:13)</p>
+        <hr style="border-color: #333; margin: 1.5rem 0;">
+        <p style="color: #555; font-size: 0.85rem;">Deployment: v2.0.0 &nbsp;|&nbsp; Environment: Production &nbsp;|&nbsp; Pod: nginx-demo-7d9f8b-xk2p</p>
       </body>
     </html>
